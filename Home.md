@@ -1,0 +1,5 @@
+SyncSwap:
+* [zkSync Grand Carnival Week! Join 30,000 limited SyncSwap CAP Airdrop!](https://taskon.xyz/campaign/detail/5551)
+
+KaratDAO:
+* [Airdrop Claim](karatdao.com/network/airdrop)
