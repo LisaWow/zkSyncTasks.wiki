@@ -3,3 +3,6 @@ SyncSwap:
 
 KaratDAO:
 * [Airdrop Claim](https://karatdao.com/network/airdrop)
+
+NFT:
+* [Tabi Mermaid](https://tabi.lol/mermaid)
