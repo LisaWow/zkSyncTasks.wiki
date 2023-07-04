@@ -6,3 +6,4 @@ KaratDAO:
 
 NFT:
 * [Tabi Mermaid](https://tabi.lol/mermaid)
+* [Bounce Finance](https://app.bounce.finance/okxActivity/zksyncera/1)
